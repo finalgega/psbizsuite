@@ -1,9 +1,16 @@
-namespace psbizsuite
+using Microsoft.AspNetCore.Builder;
+using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Hosting;
+
+var builder = WebApplication.CreateBuilder(args);
+
+//Add services to the container.
+builder.Services.AddControllersWithViews();
+
+var app = builder.Build();
+
+if(!app.Environment.IsDevelopment())
 {
-    public class Program
-    {
-        var builder = WebApplication.CreateBuilder(args);
-        
-        
-    }
+    app.UseExceptionHandler("/Home/Error");
+    app.UseHsts();
 }

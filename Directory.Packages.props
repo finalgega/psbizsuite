@@ -1,0 +1,23 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <NoWarn>$(NoWarn);NU1507</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="EntityFramework" Version="6.5.1" />
+    <PackageVersion Include="Microsoft.AspNet.Mvc" Version="4.0.20710.0" />
+    <PackageVersion Include="Microsoft.AspNet.Razor" Version="2.0.20710.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi" Version="4.0.20710.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.Client" Version="6.0.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.Core" Version="4.0.20710.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebApi.WebHost" Version="4.0.20710.0" />
+    <PackageVersion Include="Microsoft.AspNet.WebPages" Version="2.0.20710.0" />
+    <PackageVersion Include="Microsoft.Net.Http" Version="2.0.20710.0" />
+    <PackageVersion Include="Microsoft.Web.Infrastructure" Version="1.0.0.0" />
+    <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageVersion Include="PagedList" Version="1.17.0" />
+    <PackageVersion Include="System.Net.Http" Version="4.3.4" />
+    <PackageVersion Include="System.Configuration.ConfigurationManager" Version="10.0.3" />
+  </ItemGroup>
+</Project>

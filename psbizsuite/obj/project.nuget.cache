@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "01r9UyM/iIA=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Sypeskder\\source\\repos\\finalgega\\psbizsuite\\psbizsuite\\psbizsuite.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1008",
+      "level": "Error",
+      "message": "Projects that use central package version management should not define the version on the PackageReference items but on the PackageVersion items: PagedList;EntityFramework;Newtonsoft.Json;Microsoft.AspNet.WebApi.Client.",
+      "projectPath": "C:\\Users\\Sypeskder\\source\\repos\\finalgega\\psbizsuite\\psbizsuite\\psbizsuite.csproj",
+      "filePath": "C:\\Users\\Sypeskder\\source\\repos\\finalgega\\psbizsuite\\psbizsuite\\psbizsuite.csproj",
+      "targetGraphs": []
+    }
+  ]
+}
